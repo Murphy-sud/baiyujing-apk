@@ -61,6 +61,11 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 private val UpdateLogs = listOf(
+    "v1.0.5" to listOf(
+        "重要接口路径与参数名改为密文存放，运行时按需解密",
+        "请求新增时间戳、随机数与 HMAC-SHA256 签名",
+        "移除源码内注释提示",
+    ),
     "v1.0.4" to listOf(
         "新增抽奖转盘：单抽 / 十连抽、实时奖池、中奖播报与我的记录",
         "首页服务中心与「我的」页新增抽奖转盘入口",

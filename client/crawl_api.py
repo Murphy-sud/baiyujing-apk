@@ -1,19 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-接口爬取器：从 13.14.52:0000 的前端产物里抽出全部 HTTP 接口。
-
-流程（与人工逆向一致）：
-  1. GET <ENTRY>（环境变量 BYJ_ENTRY 指定） -> 取 <script>/<link> 里的 /assets/*.js
-  2. GET /assets/site-*.js          -> 里面 __vite__mapDeps 列了全部懒加载 chunk
-  3. 并发拉取所有 chunk，正则抽 (get|post|put|delete|patch)(`/path`)
-  4. 归一化 /${var}/... 模板路径，按首段分组写 docs/api_inventory.json
-
-用法：
-    python crawl_api.py
-    python crawl_api.py --out ../docs/api_inventory.json -j 16
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -41,13 +25,11 @@ NOISE_HOSTS = (
     "tooltip", "top", "type", "value", "zlevel", "scale", "symbolRotate",
 )
 
-
 def fetch(session: requests.Session, path: str, timeout: float = 20.0) -> str:
     url = path if path.startswith("http") else BASE + path
     r = session.get(url, timeout=timeout)
     r.raise_for_status()
     return r.text
-
 
 def collect_chunks(session: requests.Session) -> List[str]:
     html = fetch(session, ENTRY)
@@ -60,19 +42,16 @@ def collect_chunks(session: requests.Session) -> List[str]:
             assets.add("/assets/" + name)
     return sorted(assets)
 
-
 CALL_RE = re.compile(
-    r"""\.(get|post|put|delete|patch)\(\s*[`'"]([^`'"]{2,120})[`'"]""",
     re.IGNORECASE,
 )
-
 
 def extract(js: str) -> Set[Tuple[str, str]]:
     out: Set[Tuple[str, str]] = set()
     for method, path in CALL_RE.findall(js):
         if not path.startswith("/"):
             continue
-        if "${" in path:  # 归一化模板变量，保留结构
+        if "${" in path:
             path = re.sub(r"\$\{[^}]*\}", "{param}", path)
         first = path.lstrip("/").split("/")[0].split("?")[0]
         if first in NOISE_HOSTS and "/" not in path.lstrip("/")[5:]:
@@ -81,7 +60,6 @@ def extract(js: str) -> Set[Tuple[str, str]]:
             continue
         out.add((method.upper(), path))
     return out
-
 
 def main(argv: List[str] | None = None) -> int:
     here = os.path.dirname(os.path.abspath(__file__))
@@ -103,7 +81,7 @@ def main(argv: List[str] | None = None) -> int:
     def work(path: str) -> Tuple[str, Set[Tuple[str, str]]]:
         try:
             js = fetch(s, path, timeout=25)
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             errors.append(f"{path}: {e}")
             return path, set()
         return path, extract(js)
@@ -150,7 +128,6 @@ def main(argv: List[str] | None = None) -> int:
     if errors:
         print(f"      抓取失败 {len(errors)} 个（不影响结果）")
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())

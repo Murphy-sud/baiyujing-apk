@@ -330,8 +330,6 @@ data class WheelTenResult(
     val totalPrice: Double = 0.0,
 )
 
-// ------------------------------------------------------------------- 解析
-
 fun JsonElement.toSiteConfig(): SiteConfig {
     val o = obj()
     return SiteConfig(

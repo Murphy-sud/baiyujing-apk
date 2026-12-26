@@ -1,8 +1,4 @@
 ﻿# 一键构建 / 安装白玉京原生 App
-# 用法：
-#   powershell -ExecutionPolicy Bypass -File tools\build_android.ps1
-#   powershell -ExecutionPolicy Bypass -File tools\build_android.ps1 -Install -Mock -Device emulator-5554
-#   powershell -ExecutionPolicy Bypass -File tools\build_android.ps1 -GradleHome D:\mcp\gradle-home
 param(
     [string]$AndroidSdk = $env:ANDROID_HOME,
     [string]$JavaHome   = $env:JAVA_HOME,
@@ -73,4 +69,3 @@ if ($Install) {
     & $adb @target install -r $apk
     & $adb @target shell am start -n com.byj.app/.MainActivity
 }
-

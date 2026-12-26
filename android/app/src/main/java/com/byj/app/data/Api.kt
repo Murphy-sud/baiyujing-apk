@@ -23,7 +23,6 @@ import java.util.concurrent.TimeUnit
 
 class ApiException(val code: Int, override val message: String) : Exception(message)
 
-/** 本地会话：token + BaseURL，落在 SharedPreferences。 */
 object Session {
     private const val PREF = "byj_session"
     private lateinit var sp: android.content.SharedPreferences
@@ -32,7 +31,6 @@ object Session {
     var token: String? = null
         private set
 
-    /** 401 回调：由 UI 注册，用于把登录态切回登录页。 */
     var onUnauthorized: (() -> Unit)? = null
 
     fun init(ctx: Context) {
@@ -59,7 +57,6 @@ object Session {
     val loggedIn: Boolean get() = !token.isNullOrBlank()
 }
 
-/** HTTP 层：OkHttp + kotlinx JSON，无 Retrofit。 */
 object Api {
     private val media = "application/json; charset=utf-8".toMediaType()
     private val json = Json { ignoreUnknownKeys = true; isLenient = true }
@@ -76,17 +73,23 @@ object Api {
         body: JsonElement? = null
     ): JsonObject = withContext(Dispatchers.IO) {
         val url = buildUrl(path, query)
+        val m = method.uppercase()
+        val bodyText = if (m == "POST" || m == "PUT" || m == "PATCH") body?.toString() ?: "{}" else ""
         val rb = Request.Builder()
             .url(url)
             .header("Accept", "application/json")
             .header("User-Agent", "ByjNative/1.0 (Android)")
         Session.token?.let { rb.header("Authorization", "Bearer $it") }
-        when (method.uppercase()) {
+        applyGuard(
+            rb, m, relativeUrl(url, path),
+            Sec.sha256(bodyText.toByteArray(Charsets.UTF_8)),
+        )
+        when (m) {
             "GET" -> rb.get()
             "DELETE" -> rb.delete()
-            "POST" -> rb.post((body?.toString() ?: "{}").toRequestBody(media))
-            "PUT" -> rb.put((body?.toString() ?: "{}").toRequestBody(media))
-            else -> rb.method(method.uppercase(), null)
+            "POST" -> rb.post(bodyText.toRequestBody(media))
+            "PUT" -> rb.put(bodyText.toRequestBody(media))
+            else -> rb.method(m, null)
         }
         client.newCall(rb.build()).execute().use { resp ->
             val text = resp.body?.string().orEmpty()
@@ -127,12 +130,14 @@ object Api {
             .setType(MultipartBody.FORM)
             .addFormDataPart(field, filename, bytes.toRequestBody(mime.toMediaType()))
             .build()
+        val url = Session.baseUrl.trimEnd('/') + "/api" + path
         val rb = Request.Builder()
-            .url(Session.baseUrl.trimEnd('/') + "/api" + path)
+            .url(url)
             .header("Accept", "application/json")
             .header("User-Agent", "ByjNative/1.2 (Android)")
             .post(multipart)
         Session.token?.let { rb.header("Authorization", "Bearer $it") }
+        applyGuard(rb, "POST", relativeUrl(url, path), Sec.sha256(bytes))
         client.newCall(rb.build()).execute().use { resp ->
             val text = resp.body?.string().orEmpty()
             val el = runCatching { json.parseToJsonElement(text) }.getOrElse {
@@ -159,10 +164,22 @@ object Api {
         return if (q.isEmpty()) base else "$base?$q"
     }
 
+    private fun relativeUrl(url: String, fallback: String): String {
+        val base = Session.baseUrl.trimEnd('/')
+        return if (url.startsWith(base)) url.substring(base.length) else fallback
+    }
+
+    private fun applyGuard(rb: Request.Builder, method: String, canonical: String, bodyDigest: String) {
+        val ts = System.currentTimeMillis()
+        val nonce = Sec.nonce()
+        rb.header("X-Byj-Ts", ts.toString())
+        rb.header("X-Byj-Nonce", nonce)
+        rb.header("X-Byj-Sign", Sec.sign(method, canonical, bodyDigest, ts, nonce))
+        rb.header("X-Byj-Client", "native-2")
+    }
+
     private fun enc(s: String) = URLEncoder.encode(s, "UTF-8")
 }
-
-// ------------------------------------------------------------------ JSON 工具
 
 fun JsonElement?.obj(): JsonObject = this as? JsonObject ?: JsonObject(emptyMap<String, JsonElement>())
 fun JsonElement?.arr(): List<JsonElement> = (this as? kotlinx.serialization.json.JsonArray)?.toList() ?: emptyList()

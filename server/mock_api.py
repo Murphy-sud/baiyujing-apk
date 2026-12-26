@@ -1,15 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-白玉京 移动端 Mock 后端（零依赖，仅标准库）
-
-用途：不碰线上真实账号，跑通原生 App / Python 客户端的全流程。
-     python server/mock_api.py            # 0.0.0.0:8899
-     App 里把 BaseURL 改成 http://10.0.2.2:8899（模拟器）或 http://<PC-IP>:8899
-
-已实现接口与 docs/API.md 一致，响应信封 {code,msg,data}。
-"""
-
 from __future__ import annotations
 
 import base64
@@ -25,8 +13,6 @@ from urllib.parse import parse_qs, urlparse
 
 TOKEN = "mock-token-1"
 
-# --------------------------------------------------------------- 验证码（纯标准库）
-
 _FONT = {
     "0": ("01110", "10001", "10011", "10101", "11001", "10001", "01110"),
     "1": ("00100", "01100", "00100", "00100", "00100", "00100", "01110"),
@@ -40,9 +26,7 @@ _FONT = {
     "9": ("01110", "10001", "10001", "01111", "00001", "00010", "01100"),
 }
 
-
 def _png(width: int, height: int, pixels: list[list[tuple[int, int, int]]]) -> bytes:
-    """最小 PNG 编码器：RGB8、无滤波。"""
     raw = b"".join(
         b"\x00" + bytes(c for px in row for c in px) for row in pixels
     )
@@ -63,13 +47,11 @@ def _png(width: int, height: int, pixels: list[list[tuple[int, int, int]]]) -> b
         + chunk(b"IEND", b"")
     )
 
-
 def captcha_png(text: str, width: int = 120, height: int = 40) -> str:
     bg = (247, 245, 251)
     pixels = [[bg for _ in range(width)] for _ in range(height)]
     rnd = random.Random(text)
 
-    # 干扰线
     for _ in range(3):
         y0, y1 = rnd.randrange(height), rnd.randrange(height)
         for x in range(width):
@@ -77,7 +59,6 @@ def captcha_png(text: str, width: int = 120, height: int = 40) -> str:
             if 0 <= y < height:
                 pixels[y][x] = (205, 190, 235)
 
-    # 5x7 点阵字，放大 4 倍
     scale, top = 4, 6
     x = 8
     for ch in text:
@@ -95,7 +76,6 @@ def captcha_png(text: str, width: int = 120, height: int = 40) -> str:
         x += len(glyph[0]) * scale + 8
 
     return base64.b64encode(_png(width, height, pixels)).decode("ascii")
-
 
 USER = {
     "uid": 10086,
@@ -176,12 +156,6 @@ LOGS = [
     {"time": "2026-12-14 09:31:44", "content": "进度 42%"},
 ]
 
-# ------------------------------------------------------------------ 抽奖转盘
-# 字段与前端 wheel-BHfK1pzC.js / wheel-mZMDz9Pa.js 对齐：
-#   GET  /api/wheel             -> enabled, price, prizes[], logs[], feed[], poolEmpty, balance, stats
-#   POST /api/wheel/spin        -> balance, index, name, amount
-#   POST /api/wheel/spin-ten    -> balance, items[], totalAmount, totalPrice
-
 WHEEL_PRICE = 2.0
 WHEEL_PRIZES = [
     {"id": 1, "name": "谢谢参与", "amount": 0.0},
@@ -217,10 +191,8 @@ WHEEL = {
     ],
 }
 
-
 def _round2(v):
     return round(float(v) + 1e-9, 2)
-
 
 def _wheel_payload():
     with WHEEL_LOCK:
@@ -243,7 +215,6 @@ def _wheel_payload():
             },
         }
 
-
 def _pick_wheel_index():
     roll = random.uniform(0, sum(WHEEL_WEIGHTS))
     acc = 0.0
@@ -252,7 +223,6 @@ def _pick_wheel_index():
         if roll <= acc:
             return i
     return len(WHEEL_WEIGHTS) - 1
-
 
 def _wheel_spin(count):
     with WHEEL_LOCK:
@@ -298,19 +268,14 @@ def _wheel_spin(count):
             "totalPrice": total_price,
         })
 
-
 def ok(data=None, msg="操作成功"):
     return {"code": 200, "msg": msg, "data": data}
-
 
 def err(code, msg):
     return {"code": code, "msg": msg, "data": None}
 
-
 class Handler(BaseHTTPRequestHandler):
     server_version = "ByjMock/1.0"
-
-    # ------------------------------------------------------------- utilities
 
     def _send(self, obj, status=200):
         raw = json.dumps(obj, ensure_ascii=False).encode()
@@ -330,31 +295,29 @@ class Handler(BaseHTTPRequestHandler):
         raw = self.rfile.read(n)
         try:
             return json.loads(raw.decode())
-        except Exception:  # noqa: BLE001
+        except Exception:
             return {}
 
     def _auth(self):
         h = self.headers.get("Authorization") or ""
         return h == f"Bearer {TOKEN}"
 
-    def log_message(self, fmt, *args):  # 精简日志
+    def log_message(self, fmt, *args):
         print(f"{self.command} {self.path.split('?')[0]} -> {args[1] if len(args) > 1 else ''}")
 
-    # ---------------------------------------------------------------- routing
-
-    def do_OPTIONS(self):  # noqa: N802
+    def do_OPTIONS(self):
         self._send(ok(None))
 
-    def do_GET(self):  # noqa: N802
+    def do_GET(self):
         self.route("GET")
 
-    def do_POST(self):  # noqa: N802
+    def do_POST(self):
         self.route("POST")
 
-    def do_PUT(self):  # noqa: N802
+    def do_PUT(self):
         self.route("PUT")
 
-    def do_DELETE(self):  # noqa: N802
+    def do_DELETE(self):
         self.route("DELETE")
 
     def route(self, method):
@@ -385,7 +348,6 @@ class Handler(BaseHTTPRequestHandler):
                 "captchaEnabled": True,
                 "uuid": "mock-uuid-" + str(int(time.time())),
                 "img": captcha_png(code),
-                # Mock 额外回传答案，方便自动化；真实接口没有该字段，客户端会忽略
                 "code": code,
             }))
 
@@ -400,7 +362,6 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/auth/logout":
             return self._send(ok(None, "退出成功"))
 
-        # 下面全部需要登录
         if not self._auth():
             return self._send(err(401, "登录已失效，请重新登录"))
 
@@ -566,7 +527,6 @@ class Handler(BaseHTTPRequestHandler):
 
         return self._send(err(404, f"Mock 未实现: {method} {path}"))
 
-
 def main():
     import argparse
 
@@ -582,7 +542,6 @@ def main():
         srv.serve_forever()
     except KeyboardInterrupt:
         srv.shutdown()
-
 
 if __name__ == "__main__":
     main()

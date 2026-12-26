@@ -1,15 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""白玉京 · 图像工坊 —— 单文件 Tkinter 图像生成客户端
-
-依赖：Python 3.9+、tkinter（自带）、Pillow（pip install pillow）
-用法：python tools/image_studio.py
-
-调用 OpenAI 兼容接口：
-  GET  {base_url}/models
-  POST {base_url}/images/generations
-配置保存在同目录 image_studio_config.json，出图保存在同目录 image_outputs/。
-"""
 from __future__ import annotations
 
 import base64
@@ -28,7 +16,7 @@ from tkinter import filedialog, messagebox, ttk
 
 try:
     from PIL import Image, ImageTk
-except ImportError:  # pragma: no cover
+except ImportError:
     print("缺少 Pillow，请先执行: pip install pillow")
     raise SystemExit(1)
 
@@ -46,7 +34,6 @@ DEFAULT_MODELS = [
 ]
 SIZES = ["1024x1024", "1024x1536", "1536x1024", "1792x1024", "1024x1792", "512x512", "auto"]
 PREVIEW_W, PREVIEW_H = 760, 620
-
 
 def load_cfg() -> dict:
     cfg = {
@@ -66,13 +53,11 @@ def load_cfg() -> dict:
             pass
     return cfg
 
-
 def save_cfg(cfg: dict) -> None:
     try:
         CFG_PATH.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
     except Exception:
         pass
-
 
 def http_json(url: str, api_key: str, payload: dict | None = None, timeout: int = 60):
     headers = {"Authorization": f"Bearer {api_key}", "Accept": "application/json"}
@@ -102,12 +87,10 @@ def http_json(url: str, api_key: str, payload: dict | None = None, timeout: int 
     except urllib.error.URLError as e:
         raise RuntimeError(f"网络错误: {e.reason}") from None
 
-
 def fetch_bytes(url: str, timeout: int = 120) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "byj-image-studio/1.0"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
-
 
 class ImageStudio(tk.Tk):
     def __init__(self):
@@ -130,7 +113,6 @@ class ImageStudio(tk.Tk):
         if self.var_key.get().strip():
             self.fetch_models(silent=True)
 
-    # ---------- 样式 ----------
     def _style(self):
         s = ttk.Style(self)
         try:
@@ -159,7 +141,6 @@ class ImageStudio(tk.Tk):
         s.configure("TCheckbutton", background=panel)
         s.configure("TRadiobutton", background=panel)
 
-    # ---------- 布局 ----------
     def _build(self):
         root = ttk.Frame(self, padding=12)
         root.pack(fill="both", expand=True)
@@ -167,7 +148,6 @@ class ImageStudio(tk.Tk):
         root.columnconfigure(1, weight=1)
         root.rowconfigure(0, weight=1)
 
-        # 左侧控制面板
         left = ttk.Frame(root, style="Panel.TFrame", padding=16)
         left.grid(row=0, column=0, sticky="nsew", padx=(0, 12))
         left.columnconfigure(0, weight=1)
@@ -246,7 +226,6 @@ class ImageStudio(tk.Tk):
         sb.grid(row=0, column=1, sticky="ns")
         self._txt_log.configure(yscrollcommand=sb.set)
 
-        # 右侧预览
         right = ttk.Frame(root, style="Panel.TFrame", padding=12)
         right.grid(row=0, column=1, sticky="nsew")
         right.columnconfigure(0, weight=1)
@@ -273,7 +252,6 @@ class ImageStudio(tk.Tk):
         self._preview.grid(row=1, column=0, sticky="nsew")
         self._preview.bind("<Configure>", lambda e: self._render())
 
-        # 初始化模型下拉
         self._cb_model["values"] = self.cfg.get("models") or DEFAULT_MODELS
 
     def _field(self, parent, row, label, entry):
@@ -297,7 +275,6 @@ class ImageStudio(tk.Tk):
         except Exception:
             self.var_n.set(1)
 
-    # ---------- 日志 / 状态 ----------
     def log(self, msg: str):
         ts = datetime.now().strftime("%H:%M:%S")
         self._txt_log.configure(state="normal")
@@ -305,7 +282,6 @@ class ImageStudio(tk.Tk):
         self._txt_log.see("end")
         self._txt_log.configure(state="disabled")
 
-    # ---------- 配置读写 ----------
     def _current_cfg(self) -> dict:
         try:
             n = int(self.var_n.get())
@@ -320,7 +296,6 @@ class ImageStudio(tk.Tk):
             "n": max(1, min(4, n)),
         }
 
-    # ---------- 模型列表 ----------
     def fetch_models(self, silent: bool = False):
         if self.busy:
             return
@@ -346,7 +321,6 @@ class ImageStudio(tk.Tk):
 
         threading.Thread(target=work, daemon=True).start()
 
-    # ---------- 生成 ----------
     def generate(self):
         if self.busy:
             return
@@ -404,7 +378,6 @@ class ImageStudio(tk.Tk):
 
         threading.Thread(target=work, daemon=True).start()
 
-    # ---------- 队列轮询 ----------
     def _poll(self):
         try:
             while True:
@@ -457,7 +430,6 @@ class ImageStudio(tk.Tk):
         elif not busy and self.var_status.get().startswith("正在"):
             self.var_status.set("就绪")
 
-    # ---------- 预览 ----------
     def step(self, delta: int):
         if not self.images:
             return
@@ -486,7 +458,6 @@ class ImageStudio(tk.Tk):
         except Exception:
             self.var_meta.set(item["path"].name)
 
-    # ---------- 导出 ----------
     def save_as(self):
         if not self.images:
             messagebox.showinfo("提示", "还没有可保存的图片")
@@ -513,10 +484,9 @@ class ImageStudio(tk.Tk):
         OUT_DIR.mkdir(parents=True, exist_ok=True)
         try:
             import os
-            os.startfile(str(OUT_DIR))  # type: ignore[attr-defined]
+            os.startfile(str(OUT_DIR))
         except Exception:
             messagebox.showinfo("输出目录", str(OUT_DIR))
-
 
 if __name__ == "__main__":
     ImageStudio().mainloop()

@@ -157,26 +157,26 @@ fun ImageCropDialog(
                     Canvas(Modifier.fillMaxSize()) {
                         val c = crop
                         val scrim = Color.Black.copy(alpha = 0.58f)
-                        // 裁剪框外遮罩
+
                         drawRect(scrim, Offset(0f, 0f), Size(size.width, c.top))
                         drawRect(scrim, Offset(0f, c.bottom), Size(size.width, size.height - c.bottom))
                         drawRect(scrim, Offset(0f, c.top), Size(c.left, c.height))
                         drawRect(scrim, Offset(c.right, c.top), Size(size.width - c.right, c.height))
-                        // 裁剪框边线
+
                         drawRect(
                             color = Color.White,
                             topLeft = c.topLeft,
                             size = c.size,
                             style = Stroke(width = 2.dp.toPx()),
                         )
-                        // 三分辅助线
+
                         val grid = Color.White.copy(alpha = 0.45f)
                         val stroke = 1.dp.toPx()
                         drawLine(grid, Offset(c.left + c.width / 3f, c.top), Offset(c.left + c.width / 3f, c.bottom), stroke)
                         drawLine(grid, Offset(c.left + c.width * 2f / 3f, c.top), Offset(c.left + c.width * 2f / 3f, c.bottom), stroke)
                         drawLine(grid, Offset(c.left, c.top + c.height / 3f), Offset(c.right, c.top + c.height / 3f), stroke)
                         drawLine(grid, Offset(c.left, c.top + c.height * 2f / 3f), Offset(c.right, c.top + c.height * 2f / 3f), stroke)
-                        // 四角拖动手柄
+
                         val handle = 7.dp.toPx()
                         listOf(
                             c.topLeft,

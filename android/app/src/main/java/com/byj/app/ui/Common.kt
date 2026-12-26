@@ -488,7 +488,6 @@ fun StatusPill(status: String) {
     )
 }
 
-/** 单选 chip 行：options = label to value */
 @Composable
 fun SingleChips(
     options: List<Pair<String, String>>,
@@ -509,7 +508,6 @@ fun SingleChips(
     }
 }
 
-/** 多选 chip 行：值用 "&" 连接（与前端 seq 序列化一致） */
 @Composable
 fun MultiChips(
     options: List<Pair<String, String>>,
@@ -534,7 +532,6 @@ fun MultiChips(
     }
 }
 
-/** 动态参数面板：switch / 下拉 / 多选 / 数字 / 区间 / 文本 */
 @Composable
 fun ParamEditor(
     defs: List<ParamDef>,

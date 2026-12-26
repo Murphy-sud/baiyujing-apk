@@ -1,25 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-白玉京（13.14.52:0000）移动端协议客户端 / 爬虫 SDK
-
-只用 requests。接口路径、请求体、序列化规则均来自前端 chunk 逆向：
-    assets/site-DLtjX-WC.js + order-BGA6jiKm.js + course-BVB6fnhN.js
-    + query-submit-DRd0d5QN.js + orders-wyQ8BXnr.js
-
-用法：
-    from byj_client import ByjClient
-    c = ByjClient(verbose=True)
-    cap = c.captcha()
-    c.login("账号", "密码", code="1234", uuid=cap["uuid"])
-    print(c.orders(page_num=1, page_size=20))
-
-命令行：
-    python byj_client.py --base http://127.0.0.1:8899 demo
-    python byj_client.py --base http://13.14.52:0000 login -u 账号 -p 密码
-    python byj_client.py orders --status 进行中
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -40,16 +18,13 @@ UA = (
     "(KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"
 )
 
-
 class ByjError(Exception):
-    """业务错误：code != 200（401 表示登录失效）。"""
 
     def __init__(self, code: int, msg: str, payload: Any = None):
         super().__init__(f"[{code}] {msg}")
         self.code = code
         self.msg = msg
         self.payload = payload
-
 
 class ByjClient:
     def __init__(
@@ -78,8 +53,6 @@ class ByjClient:
         self.token = token or self._load_token()
         if self.token:
             self.s.headers["Authorization"] = f"Bearer {self.token}"
-
-    # ------------------------------------------------------------------ core
 
     def _load_token(self) -> Optional[str]:
         try:
@@ -154,8 +127,6 @@ class ByjClient:
             raise ByjError(code, body.get("msg") or "请求失败", body.get("data"))
         return body if full else body.get("data")
 
-    # --------------------------------------------------------------- 公共接口
-
     def site_config(self) -> Dict[str, Any]:
         return self.request("GET", "/system/site-config")
 
@@ -163,7 +134,6 @@ class ByjClient:
         return self.request("GET", "/auth/captcha")
 
     def captcha_plain(self) -> str:
-        """拉验证码并落盘，返回识别结果（需 ddddocr；未安装则抛错）。"""
         data = self.captcha()
         if not data.get("captchaEnabled"):
             return ""
@@ -172,7 +142,7 @@ class ByjClient:
         with open(p, "wb") as f:
             f.write(raw)
         try:
-            import ddddocr  # type: ignore
+            import ddddocr
 
             ocr = ddddocr.DdddOcr(show_ad=False)
             text = ocr.classification(raw)
@@ -180,8 +150,6 @@ class ByjClient:
             return text
         except ImportError:
             raise ByjError(-1, f"验证码已保存到 {p}，请安装 ddddocr 或手动填写")
-
-    # ------------------------------------------------------------------ 登录
 
     def login(
         self,
@@ -192,10 +160,6 @@ class ByjClient:
         remember_device: bool = False,
         admin_verification: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """
-        先 GET /auth/captcha 拿 uuid，识别后传 code。
-        成功后自动保存 token，并返回 {token, ...}。
-        """
         body = {
             "account": account,
             "password": password,
@@ -235,8 +199,6 @@ class ByjClient:
         finally:
             self._save_token(None)
 
-    # -------------------------------------------------------------- 账户/首页
-
     def info(self) -> Dict[str, Any]:
         return self.request("GET", "/auth/info")
 
@@ -259,8 +221,6 @@ class ByjClient:
 
     def notice(self, notice_id: Any) -> Dict[str, Any]:
         return self.request("GET", f"/system/page-notice/{notice_id}")
-
-    # ------------------------------------------------------------------ 课程
 
     def categories(self, scope: Optional[str] = None) -> List[Dict[str, Any]]:
         return self.request("GET", "/course/categories", params={"scope": scope}) or []
@@ -297,11 +257,8 @@ class ByjClient:
     def collect(self, cid: Any) -> Dict[str, Any]:
         return self.request("POST", f"/course/{cid}/collect", json_body={})
 
-    # ------------------------------------------------------------- 下单参数
-
     @staticmethod
     def default_params(defs: List[Dict[str, Any]]) -> Dict[str, Any]:
-        """按前端 B() 规则生成初始值。"""
         out: Dict[str, Any] = {}
         for d in defs:
             name, typ = d.get("name"), d.get("type")
@@ -353,7 +310,6 @@ class ByjClient:
     def build_params(
         cls, defs: List[Dict[str, Any]], values: Dict[str, Any]
     ) -> Dict[str, str]:
-        """过滤空值 / 默认值，得到最终 params。"""
         out: Dict[str, str] = {}
         for d in defs:
             name = d.get("name")
@@ -367,15 +323,8 @@ class ByjClient:
             out[name] = enc
         return out
 
-    # --------------------------------------------------------------- 下单流程
-
     @staticmethod
     def parse_accounts(text: str) -> List[Dict[str, str]]:
-        """
-        前端 Ht() 同款：按行解析
-            3 段以上 -> 学校 账号 密码
-            2 段     -> 账号 密码
-        """
         rows: List[Dict[str, str]] = []
         for i, line in enumerate(re.split(r"\r\n|\r|\n", text or ""), 1):
             parts = [p for p in re.split(r"\s+", line.strip()) if p]
@@ -417,7 +366,6 @@ class ByjClient:
         city: Optional[str] = None,
         config: Optional[Dict[str, Any]] = None,
     ) -> str:
-        """查课后提交。accounts 需含 subjects:[{id,name}]。"""
         clean = [a for a in accounts if a.get("subjects")]
         if not clean:
             raise ByjError(-1, "请选择科目")
@@ -447,8 +395,6 @@ class ByjClient:
         if config:
             body["config"] = config
         return self.request("POST", "/order/submit-direct", json_body=body, full=True).get("msg")
-
-    # ------------------------------------------------------------------ 订单
 
     def orders(
         self,
@@ -487,35 +433,23 @@ class ByjClient:
     def cancel_orders(self, oids: Iterable[Any]) -> Any:
         return self.request("POST", "/order/cancel", json_body={"oids": list(oids)})
 
-    # ------------------------------------------------------------------ 财务
-
     def card_use(self, content: str) -> Dict[str, Any]:
         return self.request("POST", "/finance/card/use", json_body={"content": content})
 
     def card_query(self, content: str) -> Dict[str, Any]:
         return self.request("POST", "/finance/card/query", json_body={"content": content})
 
-    # -------------------------------------------------------------- 抽奖转盘
-
     def wheel(self) -> Dict[str, Any]:
-        """GET /wheel：转盘配置、奖池、余额、今日统计、中奖播报与我的记录。"""
         return self.request("GET", "/wheel")
 
     def wheel_spin(self) -> Dict[str, Any]:
-        """POST /wheel/spin：单次抽奖，返回 {balance, index, name, amount}。"""
         return self.request("POST", "/wheel/spin", json_body={})
 
     def wheel_spin_ten(self) -> Dict[str, Any]:
-        """POST /wheel/spin-ten：十连抽，返回 {balance, items[], totalAmount, totalPrice}。"""
         return self.request("POST", "/wheel/spin-ten", json_body={})
-
-
-# ---------------------------------------------------------------------- CLI
-
 
 def _print(obj: Any) -> None:
     print(json.dumps(obj, ensure_ascii=False, indent=2))
-
 
 def main(argv: Optional[List[str]] = None) -> int:
     ap = argparse.ArgumentParser("byj_client")
@@ -591,7 +525,6 @@ def main(argv: Optional[List[str]] = None) -> int:
     except ByjError as e:
         print("ERROR", e, file=sys.stderr)
         return 2
-
 
 if __name__ == "__main__":
     raise SystemExit(main())

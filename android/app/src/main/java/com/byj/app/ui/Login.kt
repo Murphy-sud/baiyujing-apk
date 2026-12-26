@@ -74,7 +74,7 @@ private val Accent = Color(0xFFFE2C55)
 @Composable
 fun LoginScreen(site: SiteConfig?, onLogged: (String) -> Unit) {
     val scope = rememberCoroutineScope()
-    var mode by remember { mutableIntStateOf(0) } // 0 密码登录 1 邮箱验证码登录
+    var mode by remember { mutableIntStateOf(0) }
     var account by rememberSaveable { mutableStateOf("") }
     var password by rememberSaveable { mutableStateOf("") }
     var showPwd by rememberSaveable { mutableStateOf(false) }

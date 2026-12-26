@@ -10,7 +10,6 @@ import androidx.compose.runtime.setValue
 import java.io.File
 import java.io.FileOutputStream
 
-/** 外观设置：软件背景、背景透明度、我的卡片背景，持久化到私有目录与 SharedPreferences。 */
 object Appearance {
     private const val PREF = "byj_appearance"
     private lateinit var sp: SharedPreferences
