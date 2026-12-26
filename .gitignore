@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+client/.token
+client/captcha.png
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/keystore/
+*.iml
+*.apk
+*.keystore
+*.jks
+
+# 抓取产物（可重新生成）
+# docs/api_inventory.json

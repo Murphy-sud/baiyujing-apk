@@ -1,0 +1,3145 @@
+{
+  "base": "http://13.14.52:0000/api",
+  "auth": "Authorization: Bearer <token>",
+  "entry": "/<site-entry>",
+  "chunks": 280,
+  "endpoints_total": 610,
+  "modules": {
+    "agent": [
+      {
+        "method": "POST",
+        "path": "/agent",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/agent/grades",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/agent/page",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/preview",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/quick-transfer",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/agent/transfer/payee",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/api-key",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/deduct",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/agent/{param}/invite-code",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/agent/{param}/parent",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/pledge-power",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/agent/{param}/rate",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/rate/preview",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/recharge",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/reset-password",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/reset-query-count",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/store",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/toggle-active",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/transfer-permission",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/{param}/vip",
+        "chunk": "agent-transfer-BdlQpBWY.js"
+      }
+    ],
+    "auth": [
+      {
+        "method": "GET",
+        "path": "/auth/captcha",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/email-code",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/auth/info",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login-by-code",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/password/email-code",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/password/reset",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/password/verify",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/quick-login",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/quick-login/forget",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/auth/register/config",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register/email-code",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register/pay",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register/pay/return",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/auth/register/pay/status",
+        "chunk": "site-DLtjX-WC.js"
+      }
+    ],
+    "bingli": [
+      {
+        "method": "POST",
+        "path": "/bingli/ai",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "POST",
+        "path": "/bingli/backgrounds",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "GET",
+        "path": "/bingli/backgrounds",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/bingli/backgrounds/{param}",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/bingli/config",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "GET",
+        "path": "/bingli/config",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "POST",
+        "path": "/bingli/config/test",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "POST",
+        "path": "/bingli/download",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "POST",
+        "path": "/bingli/handwrite",
+        "chunk": "bingli-Co05lirq.js"
+      },
+      {
+        "method": "GET",
+        "path": "/bingli/price",
+        "chunk": "bingli-Co05lirq.js"
+      }
+    ],
+    "blog": [
+      {
+        "method": "GET",
+        "path": "/blog/admin/posts",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "POST",
+        "path": "/blog/admin/posts",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/blog/admin/posts/{param}",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/admin/posts/{param}",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/blog/admin/posts/{param}",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/blog/admin/settings",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/admin/settings",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/archive",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/config",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/posts",
+        "chunk": "blog-DzippwC1.js"
+      },
+      {
+        "method": "GET",
+        "path": "/blog/posts/{param}",
+        "chunk": "blog-DzippwC1.js"
+      }
+    ],
+    "catka": [
+      {
+        "method": "PUT",
+        "path": "/catka/admin/prices",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "GET",
+        "path": "/catka/admin/prices",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/catka/admin/prices/hidden",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "POST",
+        "path": "/catka/admin/suppliers",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "GET",
+        "path": "/catka/admin/suppliers",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/catka/admin/suppliers/{param}",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/catka/admin/suppliers/{param}",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/catka/admin/suppliers/{param}/status",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "POST",
+        "path": "/catka/admin/suppliers/{param}/test",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "GET",
+        "path": "/catka/page",
+        "chunk": "catka-ChowTy7W.js"
+      },
+      {
+        "method": "POST",
+        "path": "/catka/upload",
+        "chunk": "catka-ChowTy7W.js"
+      }
+    ],
+    "chat-hall": [
+      {
+        "method": "DELETE",
+        "path": "/chat-hall/admin/messages",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "POST",
+        "path": "/chat-hall/admin/mute",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "GET",
+        "path": "/chat-hall/admin/mutes",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/chat-hall/admin/settings",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "GET",
+        "path": "/chat-hall/admin/settings",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "GET",
+        "path": "/chat-hall/messages",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "POST",
+        "path": "/chat-hall/messages",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "POST",
+        "path": "/chat-hall/messages/{param}/recall",
+        "chunk": "chathall-CyMPbgnz.js"
+      },
+      {
+        "method": "GET",
+        "path": "/chat-hall/state",
+        "chunk": "chathall-CyMPbgnz.js"
+      }
+    ],
+    "common": [
+      {
+        "method": "POST",
+        "path": "/common/upload",
+        "chunk": "TinymceEditor-ByFAtgAS.js"
+      }
+    ],
+    "course": [
+      {
+        "method": "POST",
+        "path": "/course/admin/category",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/category/options",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/category/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/category/sort",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/category/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/course/admin/category/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/course/admin/category/{param}/courses",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/course",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/course/category",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/course/chaoxing-ids",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/course/delete",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/course/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/course/status",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/course/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/docking/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/docking/{param}/import",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/docking/{param}/update-price",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/grade",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/grade/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/grade/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/course/admin/grade/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/monitor",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/monitor",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/monitor/exec-prefix",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/monitor/logs",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/monitor/push-test",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/monitor/{param}/courses",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/monitor/{param}/local-prices",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/monitor/{param}/local-prices",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/monitor/{param}/sync",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/monitor/{param}/upstream-categories",
+        "chunk": "monitor-BT3-I7N6.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/secret-price",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/admin/secret-price/delete",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/admin/secret-price/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/admin/secret-price/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/browse/categories",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/browse/latest",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/browse/prices",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/categories",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/direct-courses",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/member",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/member/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/course/member/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/course/member/{param}",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/names",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/query-courses/page",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/course/{param}/collect",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/{param}/expand",
+        "chunk": "course-BVB6fnhN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/course/{param}/params",
+        "chunk": "course-BVB6fnhN.js"
+      }
+    ],
+    "file": [
+      {
+        "method": "POST",
+        "path": "/file/upload/chat-image",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/file/upload/image",
+        "chunk": "file-B3tFIh7P.js"
+      },
+      {
+        "method": "POST",
+        "path": "/file/upload/ticket-image",
+        "chunk": "file-B3tFIh7P.js"
+      }
+    ],
+    "finance": [
+      {
+        "method": "POST",
+        "path": "/finance/admin/card",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/admin/card/delete",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/admin/card/page",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/admin/pay/page",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/card/query",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/card/records",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/card/use",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/finance/my-pay",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/my-pay",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/my-pay/records",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/my-pay/withdraw",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/my-pay/withdraw/info",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/my-pay/withdraw/page",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/recharge/config",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/recharge/pay",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/recharge/records",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/recharge/return",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/recharge/usdt",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/finance/recharge/{param}/check",
+        "chunk": "finance-BB8e7boY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/finance/recharge/{param}/status",
+        "chunk": "finance-BB8e7boY.js"
+      }
+    ],
+    "heisha": [
+      {
+        "method": "POST",
+        "path": "/heisha/admin/orders/{param}/confirm",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/admin/orders/{param}/refund",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/admin/orders/{param}/retry",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/heisha/admin/prices",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/heisha/admin/prices",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/heisha/admin/prices/{param}/hidden",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/heisha/admin/worker",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/admin/worker/token",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/face-upload",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/heisha/orders",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/orders",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/heisha/orders/{param}/cancel",
+        "chunk": "heisha-DQHZy0qA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/heisha/settings",
+        "chunk": "heisha-DQHZy0qA.js"
+      }
+    ],
+    "home": [
+      {
+        "method": "GET",
+        "path": "/home/dashboard",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/inbox",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/order-stats",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/price-changes",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/rank",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/source-stats",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/home/todo",
+        "chunk": "site-DLtjX-WC.js"
+      }
+    ],
+    "hxgk": [
+      {
+        "method": "POST",
+        "path": "/hxgk/courses",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "GET",
+        "path": "/hxgk/orders",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "GET",
+        "path": "/hxgk/orders/status-options",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "POST",
+        "path": "/hxgk/orders/{param}/cancel",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/hxgk/orders/{param}/password",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "POST",
+        "path": "/hxgk/orders/{param}/ticket",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "POST",
+        "path": "/hxgk/orders/{param}/{param}",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/hxgk/settings",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "GET",
+        "path": "/hxgk/settings",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "POST",
+        "path": "/hxgk/submit",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "GET",
+        "path": "/hxgk/tickets",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "GET",
+        "path": "/hxgk/tickets/{param}",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "POST",
+        "path": "/hxgk/tickets/{param}/followup",
+        "chunk": "hxgk-CS2iK4dl.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/hxgk/user-config",
+        "chunk": "hxgk-CS2iK4dl.js"
+      }
+    ],
+    "intern": [
+      {
+        "method": "PUT",
+        "path": "/intern/admin/maybach/prices",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/admin/maybach/prices",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/intern/admin/ml/prices",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/admin/ml/prices",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/admin/suppliers",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/admin/suppliers",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/intern/admin/suppliers/{param}",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/intern/admin/suppliers/{param}",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/intern/admin/suppliers/{param}/status",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/admin/suppliers/{param}/test",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/maybach/download",
+        "chunk": "maybach-BCbt1PYr.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/maybach/note-image",
+        "chunk": "maybach-BCbt1PYr.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/maybach/page",
+        "chunk": "maybach-BCbt1PYr.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/maybach/upload",
+        "chunk": "maybach-BCbt1PYr.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/ml/gzsc/",
+        "chunk": "mlsx-DOgE8XaL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/intern/ml/page",
+        "chunk": "mlsx-DOgE8XaL.js"
+      },
+      {
+        "method": "POST",
+        "path": "/intern/ml/upload",
+        "chunk": "mlsx-DOgE8XaL.js"
+      }
+    ],
+    "kdbsport": [
+      {
+        "method": "GET",
+        "path": "/kdbsport/admin/settings",
+        "chunk": "kdbsport-Ba_axaD9.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/kdbsport/admin/settings",
+        "chunk": "kdbsport-Ba_axaD9.js"
+      },
+      {
+        "method": "POST",
+        "path": "/kdbsport/admin/test",
+        "chunk": "kdbsport-Ba_axaD9.js"
+      },
+      {
+        "method": "GET",
+        "path": "/kdbsport/embed-token",
+        "chunk": "kdbsport-Ba_axaD9.js"
+      }
+    ],
+    "kkguokai": [
+      {
+        "method": "POST",
+        "path": "/kkguokai/courses",
+        "chunk": "kkguokai-BldxScrs.js"
+      },
+      {
+        "method": "GET",
+        "path": "/kkguokai/orders",
+        "chunk": "kkguokai-BldxScrs.js"
+      },
+      {
+        "method": "POST",
+        "path": "/kkguokai/orders/{param}/{param}",
+        "chunk": "kkguokai-BldxScrs.js"
+      },
+      {
+        "method": "GET",
+        "path": "/kkguokai/settings",
+        "chunk": "kkguokai-BldxScrs.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/kkguokai/settings",
+        "chunk": "kkguokai-BldxScrs.js"
+      },
+      {
+        "method": "POST",
+        "path": "/kkguokai/submit",
+        "chunk": "kkguokai-BldxScrs.js"
+      }
+    ],
+    "ldrun": [
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/account",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/ldrun/admin/prices",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/prices",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/ldrun/admin/prices/{param}/hidden",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/test",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/ticket-uploads",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/ticket-uploads/{param}",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/ldrun/admin/ticket-uploads/{param}",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/tickets",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/tickets",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/tickets/{param}",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/tickets/{param}/close",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/admin/tickets/{param}/messages",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/tickets/{param}/read",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/admin/tickets/{param}/replies",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/identify",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/add-times",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/auth-link",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/batch-edit-time",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/detail",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/edit-run-time",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/face-link",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/refund",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/refund-preview",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/reviews",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/reviews",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/orders/{param}/reviews/{param}",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ldrun/orders/{param}/reviews/{param}/resume",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/rules",
+        "chunk": "ldrun-CQLulR2O.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ldrun/settings",
+        "chunk": "ldrun-CQLulR2O.js"
+      }
+    ],
+    "log": [
+      {
+        "method": "GET",
+        "path": "/log/page",
+        "chunk": "list-DSuUlxxn.js"
+      }
+    ],
+    "notice": [
+      {
+        "method": "POST",
+        "path": "/notice",
+        "chunk": "notice-CxzMTKq_.js"
+      },
+      {
+        "method": "GET",
+        "path": "/notice/page",
+        "chunk": "notice-CxzMTKq_.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/notice/{param}",
+        "chunk": "notice-CxzMTKq_.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/notice/{param}",
+        "chunk": "notice-CxzMTKq_.js"
+      }
+    ],
+    "order": [
+      {
+        "method": "POST",
+        "path": "/order/cancel",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/delete",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/export",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/page",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/param-texts",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/public-query",
+        "chunk": "public-query-CJndYxs4.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/public-query/{param}/password",
+        "chunk": "public-query-CJndYxs4.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/public-query/{param}/refresh",
+        "chunk": "public-query-CJndYxs4.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/public-query/{param}/retry",
+        "chunk": "public-query-CJndYxs4.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/query-courses",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/refresh",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/refund",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/retry",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/order/status",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/submit",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/submit-direct",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/submit-excel",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/suppliers",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/{param}",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/{param}/client-logs",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/dock",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/exam-retry",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/expand",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/{param}/expand",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/fast-flush",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/instant",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/{param}/logs",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/password",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/priority",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/priority-level",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/project",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/proxy",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "GET",
+        "path": "/order/{param}/proxy-regions",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/stop",
+        "chunk": "order-BGA6jiKm.js"
+      },
+      {
+        "method": "POST",
+        "path": "/order/{param}/{param}",
+        "chunk": "order-BGA6jiKm.js"
+      }
+    ],
+    "pledge": [
+      {
+        "method": "POST",
+        "path": "/pledge/admin/record",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "GET",
+        "path": "/pledge/admin/record/page",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/pledge/admin/record/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/pledge/admin/record/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "GET",
+        "path": "/pledge/admin/rule",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "POST",
+        "path": "/pledge/admin/rule",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/pledge/admin/rule/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/pledge/admin/rule/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "GET",
+        "path": "/pledge/admin/setting",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "POST",
+        "path": "/pledge/admin/setting",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/pledge/admin/setting/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/pledge/admin/setting/{param}",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "GET",
+        "path": "/pledge/my",
+        "chunk": "pledge-Dch3OnBK.js"
+      },
+      {
+        "method": "POST",
+        "path": "/pledge/open",
+        "chunk": "pledge-Dch3OnBK.js"
+      }
+    ],
+    "sport": [
+      {
+        "method": "POST",
+        "path": "/sport/admin/apps",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/sport/admin/apps/{param}",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/sport/admin/apps/{param}",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/sport/admin/apps/{param}/status",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/sport/admin/suppliers",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/sport/admin/suppliers",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/sport/admin/suppliers/{param}",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/sport/admin/suppliers/{param}",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "GET",
+        "path": "/sport/admin/suppliers/{param}/apps",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/sport/admin/suppliers/{param}/default-apps",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/sport/admin/suppliers/{param}/move-apps",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/sport/admin/suppliers/{param}/status",
+        "chunk": "sport-DNVh66UY.js"
+      },
+      {
+        "method": "POST",
+        "path": "/sport/admin/suppliers/{param}/test",
+        "chunk": "sport-DNVh66UY.js"
+      }
+    ],
+    "store": [
+      {
+        "method": "GET",
+        "path": "/store/admin/withdraw/page",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/admin/withdraw/{param}/approve",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/admin/withdraw/{param}/reject",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/category",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/category/options",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/category/page",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/store/category/{param}",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/store/category/{param}",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/store/info",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/info",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/payment/page",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/payment/{param}/repair",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/product",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/product/add-by-category",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/product/batch",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/product/course-categories",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/product/course-options",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/product/icons",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/product/page",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/product/reprice",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/store/product/{param}",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/store/product/{param}",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/pay/return",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/public/pay/status",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/public/resolve",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/public/{param}",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/{param}/courses",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/{param}/order",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/{param}/orders",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/{param}/orders/{param}/refresh",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/public/{param}/orders/{param}/retry",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "POST",
+        "path": "/store/withdraw",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/withdraw/info",
+        "chunk": "store-JjvT4oOh.js"
+      },
+      {
+        "method": "GET",
+        "path": "/store/withdraw/page",
+        "chunk": "store-JjvT4oOh.js"
+      }
+    ],
+    "supplier": [
+      {
+        "method": "POST",
+        "path": "/supplier",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/supplier/options",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/supplier/page",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/supplier/sort",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "GET",
+        "path": "/supplier/types",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/supplier/{param}",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/supplier/{param}",
+        "chunk": "supplier-Njk5c_PA.js"
+      },
+      {
+        "method": "POST",
+        "path": "/supplier/{param}/refresh-balance",
+        "chunk": "supplier-Njk5c_PA.js"
+      }
+    ],
+    "support": [
+      {
+        "method": "GET",
+        "path": "/support/admin/auto-replies",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/support/admin/auto-replies",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/support/admin/auto-replies/{param}",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/support/admin/auto-replies/{param}",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "GET",
+        "path": "/support/admin/conversations",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/support/admin/conversations/{param}",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/support/admin/conversations/{param}/ban",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/support/admin/conversations/{param}/messages",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "GET",
+        "path": "/support/admin/conversations/{param}/messages",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/support/admin/conversations/{param}/money",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "POST",
+        "path": "/support/messages",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "GET",
+        "path": "/support/messages",
+        "chunk": "support-O2nXXgXe.js"
+      },
+      {
+        "method": "GET",
+        "path": "/support/quick-questions",
+        "chunk": "support-O2nXXgXe.js"
+      }
+    ],
+    "system": [
+      {
+        "method": "GET",
+        "path": "/system/jobs",
+        "chunk": "jobs-CCOIOOOB.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/jobs/{param}",
+        "chunk": "jobs-CCOIOOOB.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/jobs/{param}/run",
+        "chunk": "jobs-CCOIOOOB.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/jobs/{param}/stop",
+        "chunk": "jobs-CCOIOOOB.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/mail-pool",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/mail-pool",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/mail-pool/settings",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/mail-pool/settings",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/mail-pool/test",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/mail-pool/{param}",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/system/mail-pool/{param}",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/mail-pool/{param}/enabled",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/mail-pool/{param}/test",
+        "chunk": "mail-pool-Cl3LH-8p.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/mail/recipients",
+        "chunk": "mail-CY2CwpvV.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/mail/send",
+        "chunk": "mail-CY2CwpvV.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/mail/task",
+        "chunk": "mail-CY2CwpvV.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/mail/task/stop",
+        "chunk": "mail-CY2CwpvV.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/menu-config",
+        "chunk": "menu-CQ-RH8Iv.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/system/menu-config",
+        "chunk": "menu-CQ-RH8Iv.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/menu-config",
+        "chunk": "menu-CQ-RH8Iv.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/menus",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/order-list-config",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/order-page-config",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/page-notice/admin/list",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/page-notice/admin/{param}",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/page-notice/{param}",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/plugin",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/plugin/admin",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/plugin/admin",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/plugin/admin/min-money",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/system/plugin/admin/{param}",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/plugin/admin/{param}",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/plugin/admin/{param}/file",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/plugin/{param}/download",
+        "chunk": "plugin-MCAgsDpb.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/system/settings",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/settings",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/settings/course-options",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/site-config",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/update/apply",
+        "chunk": "update-qLOP6q1X.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/update/changelog",
+        "chunk": "update-qLOP6q1X.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/update/check",
+        "chunk": "update-qLOP6q1X.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/update/progress",
+        "chunk": "update-qLOP6q1X.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/check",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "GET",
+        "path": "/system/xqc-migration/progress",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/start",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/start-extras",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/start-hxgk",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/start-kkguokai",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/start-syy",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      },
+      {
+        "method": "POST",
+        "path": "/system/xqc-migration/stop",
+        "chunk": "xqc-migration-B1pRnYva.js"
+      }
+    ],
+    "syy": [
+      {
+        "method": "PUT",
+        "path": "/syy/admin/config",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/config",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/syy/admin/keys/{param}",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/syy/admin/keys/{param}/status",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/orders",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/admin/orders/{param}/settle",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/overview",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/projects",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/admin/projects/sync",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/syy/admin/projects/{param}",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/admin/reconcile",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/tenants",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/tenants/{param}/keys",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/syy/admin/tenants/{param}/status",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/admin/test",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/admin/tickets",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/charge",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/info",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/links",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/links",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/syy/links/{param}/alias",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/links/{param}/balance",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/orders",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/preview/charge",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/preview/withdraw",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/projects",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/tenant",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tenant",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tenant-links",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tenant/keys",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/tenant/keys",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/syy/tenant/keys/{param}",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/syy/tenant/keys/{param}/status",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/ticket-image/{param}",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/tickets",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tickets",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tickets/{param}",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/tickets/{param}/reply",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tree/node",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tree/orders",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tree/root",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/syy/tree/search",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/syy/withdraw",
+        "chunk": "ticket-detail-D_qFzEuC.js"
+      }
+    ],
+    "taishan": [
+      {
+        "method": "PUT",
+        "path": "/taishan/admin/flags",
+        "chunk": "taishan-L_MI2DZI.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/taishan/admin/prices",
+        "chunk": "taishan-L_MI2DZI.js"
+      },
+      {
+        "method": "GET",
+        "path": "/taishan/admin/prices",
+        "chunk": "taishan-L_MI2DZI.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/taishan/admin/prices/hidden",
+        "chunk": "taishan-L_MI2DZI.js"
+      },
+      {
+        "method": "POST",
+        "path": "/taishan/admin/sync",
+        "chunk": "taishan-L_MI2DZI.js"
+      },
+      {
+        "method": "GET",
+        "path": "/taishan/page",
+        "chunk": "taishan-L_MI2DZI.js"
+      }
+    ],
+    "tg": [
+      {
+        "method": "GET",
+        "path": "/tg/bindings",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tg/bindings/{param}/unbind",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tg/config",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/tg/config",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tg/deliveries",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tg/deliveries/{param}/retry",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tg/invites",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tg/invites",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/tg/invites/{param}",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tg/suppliers",
+        "chunk": "telegram-CatbTG0U.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tg/test",
+        "chunk": "telegram-CatbTG0U.js"
+      }
+    ],
+    "tiku": [
+      {
+        "method": "PUT",
+        "path": "/tiku/config",
+        "chunk": "tiku-DTMfZieT.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tiku/config",
+        "chunk": "tiku-DTMfZieT.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tiku/query",
+        "chunk": "tiku-DTMfZieT.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tiku/records",
+        "chunk": "tiku-DTMfZieT.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tiku/submit",
+        "chunk": "tiku-DTMfZieT.js"
+      }
+    ],
+    "tools": [
+      {
+        "method": "POST",
+        "path": "/tools/face-nav",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/face-nav",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/face-nav/admin",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/tools/face-nav/{param}",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/tools/face-nav/{param}",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/tjxd",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tools/tjxd",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/tjxd/admin",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/tjxd/icons",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tools/tjxd/recent",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/tools/tjxd/{param}",
+        "chunk": "tools-Bs1-6ZwL.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/tools/tjxd/{param}",
+        "chunk": "tools-Bs1-6ZwL.js"
+      }
+    ],
+    "tuboshu": [
+      {
+        "method": "POST",
+        "path": "/tuboshu/admin/clear-cache",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/tuboshu/admin/settings",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "GET",
+        "path": "/tuboshu/admin/settings",
+        "chunk": "interface-O0F5dgEN.js"
+      },
+      {
+        "method": "POST",
+        "path": "/tuboshu/admin/test",
+        "chunk": "interface-O0F5dgEN.js"
+      }
+    ],
+    "user": [
+      {
+        "method": "GET",
+        "path": "/user/center",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/api-key",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/api-key/reset",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/user/center/dock-ip",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/user/center/email",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/email/code",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/email/unbind",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/user/center/invite-rate",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/user/center/invite-rate/options",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/migrate",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/user/center/migrate/fee",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/user/center/notice",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/user/center/password",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/store",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/user/center/superior",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/center/vip",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "GET",
+        "path": "/user/zero-recharge/logs",
+        "chunk": "site-DLtjX-WC.js"
+      },
+      {
+        "method": "POST",
+        "path": "/user/zero-recharge/purge",
+        "chunk": "site-DLtjX-WC.js"
+      }
+    ],
+    "wesign": [
+      {
+        "method": "PUT",
+        "path": "/wesign/admin/flags",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/wesign/admin/prices",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "GET",
+        "path": "/wesign/admin/prices",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/wesign/admin/prices/hidden",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "POST",
+        "path": "/wesign/admin/sync",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "GET",
+        "path": "/wesign/page",
+        "chunk": "wesign-BAVvWR4P.js"
+      },
+      {
+        "method": "POST",
+        "path": "/wesign/upload",
+        "chunk": "wesign-BAVvWR4P.js"
+      }
+    ],
+    "wheel": [
+      {
+        "method": "GET",
+        "path": "/wheel",
+        "chunk": "wheel-Bw-8Db3G.js"
+      },
+      {
+        "method": "GET",
+        "path": "/wheel/admin",
+        "chunk": "wheel-Bw-8Db3G.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/wheel/admin",
+        "chunk": "wheel-Bw-8Db3G.js"
+      },
+      {
+        "method": "GET",
+        "path": "/wheel/admin/logs",
+        "chunk": "wheel-Bw-8Db3G.js"
+      },
+      {
+        "method": "POST",
+        "path": "/wheel/spin",
+        "chunk": "wheel-Bw-8Db3G.js"
+      },
+      {
+        "method": "POST",
+        "path": "/wheel/spin-ten",
+        "chunk": "wheel-Bw-8Db3G.js"
+      }
+    ],
+    "work": [
+      {
+        "method": "POST",
+        "path": "/work",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/convert-upstream",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "GET",
+        "path": "/work/page",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/work/quick-replies",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "GET",
+        "path": "/work/quick-replies",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/sync",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "GET",
+        "path": "/work/{param}",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "DELETE",
+        "path": "/work/{param}",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/answer",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/append",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/close",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/ignore",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/refund",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      },
+      {
+        "method": "POST",
+        "path": "/work/{param}/sync",
+        "chunk": "quick-reply-B0bj-G_b.js"
+      }
+    ],
+    "xingtu": [
+      {
+        "method": "PUT",
+        "path": "/xingtu/admin/prices",
+        "chunk": "xingtu-DmU64rSX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/xingtu/admin/prices",
+        "chunk": "xingtu-DmU64rSX.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/xingtu/admin/prices/{param}/hidden",
+        "chunk": "xingtu-DmU64rSX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/xingtu/admin/test",
+        "chunk": "xingtu-DmU64rSX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/xingtu/page",
+        "chunk": "xingtu-DmU64rSX.js"
+      }
+    ],
+    "yandian": [
+      {
+        "method": "GET",
+        "path": "/yandian/admin/settings",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/yandian/admin/settings",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "POST",
+        "path": "/yandian/admin/test",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "POST",
+        "path": "/yandian/admin/{param}",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "GET",
+        "path": "/yandian/admin/{param}",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "GET",
+        "path": "/yandian/order_download",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "POST",
+        "path": "/yandian/{param}",
+        "chunk": "yandian-DXuLhEH8.js"
+      },
+      {
+        "method": "GET",
+        "path": "/yandian/{param}",
+        "chunk": "yandian-DXuLhEH8.js"
+      }
+    ],
+    "ydsj": [
+      {
+        "method": "GET",
+        "path": "/ydsj/admin/config",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/ydsj/admin/config",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/admin/pull-schools",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/admin/test",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/orders",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/orders",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/orders/{param}",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/schools",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/settings",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/students",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/students/info",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "GET",
+        "path": "/ydsj/students/logs",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/students/modify",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/students/refund",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      },
+      {
+        "method": "POST",
+        "path": "/ydsj/students/sync",
+        "chunk": "ydsj-util-BNB7KbjD.js"
+      }
+    ],
+    "yfdk": [
+      {
+        "method": "PUT",
+        "path": "/yfdk/admin/flags",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/yfdk/admin/prices",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      },
+      {
+        "method": "GET",
+        "path": "/yfdk/admin/prices",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/yfdk/admin/prices/hidden",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      },
+      {
+        "method": "POST",
+        "path": "/yfdk/admin/sync",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      },
+      {
+        "method": "GET",
+        "path": "/yfdk/page",
+        "chunk": "yfdk-WV-zPIJ5.js"
+      }
+    ],
+    "youyou": [
+      {
+        "method": "POST",
+        "path": "/youyou/action",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "GET",
+        "path": "/youyou/action",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/youyou/admin/prices",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "GET",
+        "path": "/youyou/admin/prices",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/youyou/admin/settings",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "GET",
+        "path": "/youyou/admin/settings",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "POST",
+        "path": "/youyou/admin/test",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "GET",
+        "path": "/youyou/config",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "GET",
+        "path": "/youyou/download/{param}/{param}",
+        "chunk": "youyou-CEJT0lks.js"
+      },
+      {
+        "method": "POST",
+        "path": "/youyou/upload",
+        "chunk": "youyou-CEJT0lks.js"
+      }
+    ],
+    "zhiwen": [
+      {
+        "method": "GET",
+        "path": "/zhiwen/action",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "POST",
+        "path": "/zhiwen/action",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "GET",
+        "path": "/zhiwen/admin/prices",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/zhiwen/admin/prices",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/zhiwen/admin/settings",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "GET",
+        "path": "/zhiwen/admin/settings",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "POST",
+        "path": "/zhiwen/admin/test",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "GET",
+        "path": "/zhiwen/config",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      },
+      {
+        "method": "POST",
+        "path": "/zhiwen/upload",
+        "chunk": "zhiwen-CFLnwAQ7.js"
+      }
+    ],
+    "{param}": [
+      {
+        "method": "PUT",
+        "path": "/{param}/admin/prices",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/{param}/admin/prices",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "PUT",
+        "path": "/{param}/admin/prices/{param}/hidden",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/admin/test",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/{param}/drill",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/{param}/orders",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/orders",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/pass",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/refund",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/renew",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/{param}/schools",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "GET",
+        "path": "/{param}/settings",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/status",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/sub",
+        "chunk": "orange-D2ocBKpX.js"
+      },
+      {
+        "method": "POST",
+        "path": "/{param}/sync",
+        "chunk": "orange-D2ocBKpX.js"
+      }
+    ]
+  }
+}

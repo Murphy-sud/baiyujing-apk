@@ -1,0 +1,13 @@
+{
+  "base_url": "http://13.14.52:0000/v1",
+  "api_key": "sk-7892da6c67541ebd7e42e210a550c22ed2f109b53d8b390506ebd21ea03777af",
+  "model": "gpt-image-2.5-5pro",
+  "models": [
+    "gpt-image-2.5-5pro",
+    "gpt-image-4.5-NSFW",
+    "gpt-image-5-NSFW",
+    "gpt-image-NSFW-Z"
+  ],
+  "size": "1024x1536",
+  "n": 1
+}
